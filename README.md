@@ -135,6 +135,7 @@
 | [Folk](https://www.folk.app) | AI-powered contact enrichment and pipeline management — popular with VCs | From $20/user/mo |
 | [Affinity](https://www.affinity.co) | Relationship intelligence for dealmakers — auto-captures emails and meetings | Contact for pricing |
 | [Breakcold](https://breakcold.com) | Social selling CRM — AI-assisted LinkedIn outreach and pipeline tracking | From $29/user/mo |
+| [Lead Scorer MCP](https://lead-scorer.com/mcp-server) | B2B teams use their AI assistant to monitor market conversations, prepare content and outreach, and track opportunities in one CRM | Free CRM and MCP access, Pro from €99/month |
 
 ---
 
