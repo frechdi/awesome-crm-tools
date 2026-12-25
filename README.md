@@ -134,6 +134,7 @@
 | [Attio](https://attio.com) | AI-native CRM built for modern go-to-market teams — automatic data enrichment | From $34/user/mo |
 | [Folk](https://www.folk.app) | AI-powered contact enrichment and pipeline management — popular with VCs | From $20/user/mo |
 | [Affinity](https://www.affinity.co) | Relationship intelligence for dealmakers — auto-captures emails and meetings | Contact for pricing |
+| [Leadsets](https://www.leadsets.ai) | Unlimited B2B contact and company data API and remote MCP server for AI agents | Free / From $29/mo |
 | [Breakcold](https://breakcold.com) | Social selling CRM — AI-assisted LinkedIn outreach and pipeline tracking | From $29/user/mo |
 
 ---
